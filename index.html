@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الطقس وتغيراته</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Courier New', monospace;
+    color:#ffffff;
+    background-color:#0b132b;
+    background-image:
+      repeating-linear-gradient(
+        0deg,
+        rgba(0,200,255,0.05),
+        rgba(0,200,255,0.05) 1px,
+        transparent 1px,
+        transparent 20px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(0,200,255,0.05),
+        rgba(0,200,255,0.05) 1px,
+        transparent 1px,
+        transparent 20px
+      );
+}
+
+header{
+    text-align:center;
+    padding:40px;
+    background:rgba(0,0,0,0.6);
+    border-bottom:2px solid #00c8ff;
+}
+
+header h1{
+    color:#00c8ff;
+    font-size:38px;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:40px;
+}
+
+.box{
+    background:rgba(0,0,0,0.7);
+    border:1px solid #00c8ff;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:30px;
+}
+
+.box h2{
+    color:#00c8ff;
+}
+
+.icon{
+    display:block;
+    margin:20px auto;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid #00c8ff;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌦️ الطقس وتغيراته</h1>
+    <p>الظواهر الجوية وتأثيرها على حياتنا</p>
+</header>
+
+<section>
+
+<div class="box">
+    <h2>ما هو الطقس؟</h2>
+    <p>
+        الطقس هو حالة الجو في مكان معين خلال فترة زمنية قصيرة،
+        ويشمل درجة الحرارة، الرياح، الأمطار، الرطوبة، والغيوم.
+        يختلف الطقس من يوم لآخر وقد يتغير خلال ساعات.
+    </p>
+</div>
+
+<div class="box">
+    <h2>عناصر الطقس</h2>
+    <ul>
+        <li>درجة الحرارة</li>
+        <li>الرياح</li>
+        <li>الأمطار</li>
+        <li>الغيوم</li>
+        <li>الرطوبة</li>
+    </ul>
+</div>
+
+<!-- أيقونة طقس -->
+<svg class="icon" width="140" height="140" viewBox="0 0 140 140">
+    <circle cx="50" cy="50" r="25" fill="#FFD700"/>
+    <ellipse cx="75" cy="70" rx="40" ry="25" fill="#cccccc"/>
+    <ellipse cx="50" cy="80" rx="35" ry="22" fill="#aaaaaa"/>
+</svg>
+
+<div class="box">
+    <h2>تغيرات الطقس</h2>
+    <p>
+        تحدث تغيرات الطقس نتيجة اختلاف الضغط الجوي ودرجات الحرارة
+        وحركة الرياح. قد تكون هذه التغيرات بسيطة مثل تغير درجة الحرارة،
+        أو قوية مثل العواصف والأمطار الغزيرة.
+    </p>
+</div>
+
+<div class="box">
+    <h2>تأثير الطقس على الإنسان</h2>
+    <p>
+        يؤثر الطقس على حياة الإنسان اليومية مثل الزراعة،
+        السفر، الصحة، والأنشطة الخارجية.
+        لذلك من المهم متابعة حالة الطقس واتخاذ الاحتياطات اللازمة.
+    </p>
+</div>
+
+<div class="box">
+    <h2>الخاتمة</h2>
+    <p>
+        الطقس وتغيراته جزء أساسي من حياتنا،
+        وفهمه يساعدنا على التكيف مع الظروف الجوية
+        وحماية أنفسنا والبيئة من المخاطر.
+    </p>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2025 | موضوع تعليمي عن الطقس</p>
+</footer>
+
+</body>
+      </html>
